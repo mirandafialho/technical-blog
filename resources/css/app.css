@@ -1,0 +1,24 @@
+:root {
+    color-scheme: dark;
+    color: #ede9df;
+    background: #161819;
+    font: 1rem/1.65 system-ui, sans-serif;
+}
+body { margin: 0; }
+header, main, footer { box-sizing: border-box; max-width: 49rem; margin: auto; padding: 1.5rem; }
+nav { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #454845; padding-bottom: .8rem; }
+main { padding-block: 3rem; min-height: 64vh; }
+a { color: #92d4be; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #f4bc76; outline-offset: .25em; }
+.brand, time, .eyebrow, code, pre { font-family: ui-monospace, monospace; }
+.brand, .eyebrow { color: #f4bc76; }
+h1, h2 { line-height: 1.2; }
+h1 { margin: .4em 0; font-size: clamp(2rem, 7vw, 4rem); letter-spacing: -.045em; }
+.intro { max-width: 42ch; color: #cac7bf; font-size: 1.2rem; }
+section { margin-top: 3rem; }
+.posts { list-style: none; padding: 0; }
+.posts li { display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding-block: .8rem; border-top: 1px solid #454845; }
+time, footer { color: #b5b4ac; }
+.prose { margin-block: 2rem; overflow-wrap: anywhere; }
+pre { overflow-x: auto; background: #222726; padding: 1rem; }
+img { max-width: 100%; height: auto; }
